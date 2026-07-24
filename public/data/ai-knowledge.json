@@ -1,0 +1,175 @@
+{
+  "owner": {
+    "name": "Satyam Thakur",
+    "title": "Full-Stack Developer & AI/ML Engineer",
+    "email": "hello@satyamthakur.in",
+    "location": "India",
+    "website": "satyamthakur.in",
+    "bio": "Passionate developer and AI/ML engineer with 5+ years of experience building scalable web applications and intelligent systems. I thrive at the intersection of software engineering and machine learning — turning research ideas into production-ready products.",
+    "availability": "Open to freelance projects, full-time roles, and interesting collaborations.",
+    "yearsExperience": 5,
+    "projectsCount": 20,
+    "mlModelsCount": 10
+  },
+  "social": {
+    "github": "https://github.com/satyamthakur",
+    "linkedin": "https://linkedin.com/in/satyamthakur",
+    "twitter": "https://twitter.com/satyamthakur"
+  },
+  "skills": {
+    "Languages": ["Python", "JavaScript", "TypeScript", "Go", "SQL", "Bash"],
+    "Frameworks": ["React", "Next.js", "FastAPI", "Node.js", "Express", "Django"],
+    "AI/ML Tools": ["PyTorch", "TensorFlow", "HuggingFace", "scikit-learn", "ONNX", "LangChain"],
+    "DevOps": ["Docker", "Kubernetes", "AWS", "GitHub Actions", "Terraform", "MLflow"]
+  },
+  "projects": [
+    {
+      "title": "Neural Style Transfer App",
+      "description": "Real-time artistic style transfer using PyTorch and a React frontend with WebSocket streaming.",
+      "techStack": ["React", "Python", "PyTorch", "FastAPI", "WebSocket"],
+      "link": "https://github.com/satyamthakur",
+      "featured": true
+    },
+    {
+      "title": "LLM-Powered Code Review Bot",
+      "description": "GitHub Action bot that reviews PRs using OpenAI GPT-4 and posts inline comments automatically.",
+      "techStack": ["Node.js", "OpenAI API", "GitHub Actions", "TypeScript"],
+      "link": "https://github.com/satyamthakur",
+      "featured": true
+    },
+    {
+      "title": "Real-Time Object Detection Dashboard",
+      "description": "Browser-based YOLO v8 inference pipeline with live webcam feed and bounding-box overlays.",
+      "techStack": ["React", "ONNX Runtime Web", "YOLOv8", "Canvas API"],
+      "link": "https://github.com/satyamthakur",
+      "featured": true
+    },
+    {
+      "title": "Distributed ML Training Orchestrator",
+      "description": "Kubernetes-native job scheduler for distributed PyTorch training with auto-scaling and experiment tracking.",
+      "techStack": ["Python", "Kubernetes", "PyTorch", "MLflow", "Helm"],
+      "link": "https://github.com/satyamthakur",
+      "featured": false
+    },
+    {
+      "title": "Semantic Search Engine",
+      "description": "Vector-based document search using sentence transformers and Pinecone with a Next.js UI.",
+      "techStack": ["Next.js", "Python", "Sentence Transformers", "Pinecone", "FastAPI"],
+      "link": "https://github.com/satyamthakur",
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "company": "TechCorp AI Labs",
+      "role": "Senior ML Engineer",
+      "period": "Jun 2022 – Present",
+      "highlights": [
+        "Reduced model training time by 40% via distributed data-parallel training on 64 GPUs",
+        "Built an internal AutoML framework adopted by 12 product teams",
+        "Mentored 4 junior engineers and led weekly ML reading group"
+      ],
+      "techStack": ["Python", "PyTorch", "Kubernetes", "MLflow", "AWS SageMaker"]
+    },
+    {
+      "company": "DataStream Inc.",
+      "role": "Full-Stack Developer",
+      "period": "Mar 2020 – May 2022",
+      "highlights": [
+        "Architected a React + D3 dashboard serving 50k daily active users",
+        "Migrated monolith to microservices, cutting deployment time from 2 hours to 8 minutes",
+        "Implemented end-to-end encryption for all customer data pipelines"
+      ],
+      "techStack": ["React", "Node.js", "PostgreSQL", "Kafka", "Docker"]
+    },
+    {
+      "company": "StartupXYZ",
+      "role": "AI Research Intern",
+      "period": "Jun 2019 – Dec 2019",
+      "highlights": [
+        "Fine-tuned BERT achieving 94% accuracy on support ticket classification",
+        "Published internal technical report on few-shot learning approaches",
+        "Deployed model to production serving 10k requests/day"
+      ],
+      "techStack": ["Python", "HuggingFace", "BERT", "Flask", "Redis"]
+    }
+  ],
+  "faq": [
+    {
+      "triggers": ["hire", "available", "freelance", "work together", "collaborate", "opportunity", "job", "contract"],
+      "answer": "Yes! Satyam is currently open to freelance projects, full-time roles, and interesting collaborations. The best way to reach him is at hello@satyamthakur.in or via LinkedIn."
+    },
+    {
+      "triggers": ["rate", "price", "cost", "charge", "fee", "budget"],
+      "answer": "Satyam's rates vary depending on project scope and complexity. Please reach out at hello@satyamthakur.in with your project details for a custom quote."
+    },
+    {
+      "triggers": ["resume", "cv", "download"],
+      "answer": "You can request Satyam's resume by emailing hello@satyamthakur.in. He'll send it over promptly!"
+    },
+    {
+      "triggers": ["location", "where", "based", "country", "timezone"],
+      "answer": "Satyam is based in India and works with clients globally across all timezones."
+    },
+    {
+      "triggers": ["react", "frontend", "web", "website", "ui", "ux"],
+      "answer": "Satyam is highly proficient in React, Next.js, TypeScript, and modern frontend tooling. He has built dashboards serving 50k+ daily users and production-grade SPAs."
+    },
+    {
+      "triggers": ["python", "backend", "api", "fastapi", "django", "node"],
+      "answer": "Satyam builds robust backends with Python (FastAPI, Django) and Node.js (Express). He's comfortable with REST APIs, WebSockets, and microservices architecture."
+    },
+    {
+      "triggers": ["machine learning", "ml", "ai", "deep learning", "neural", "model", "pytorch", "tensorflow"],
+      "answer": "AI/ML is Satyam's core expertise. He works with PyTorch, TensorFlow, HuggingFace Transformers, and has deployed models to production at scale — including NLP, computer vision, and generative AI systems."
+    },
+    {
+      "triggers": ["llm", "gpt", "openai", "langchain", "chatgpt", "generative"],
+      "answer": "Satyam has hands-on experience with LLMs — he built an LLM-powered code review bot using GPT-4 and works with LangChain for RAG pipelines and AI agents."
+    },
+    {
+      "triggers": ["cloud", "aws", "kubernetes", "docker", "devops", "deploy", "mlops"],
+      "answer": "Satyam is experienced with AWS (SageMaker, EC2, S3), Kubernetes, Docker, and MLflow for end-to-end MLOps pipelines. He reduced training time by 40% using distributed GPU training."
+    },
+    {
+      "triggers": ["contact", "email", "reach", "message", "talk", "connect"],
+      "answer": "You can reach Satyam at hello@satyamthakur.in, on GitHub at github.com/satyamthakur, or on LinkedIn at linkedin.com/in/satyamthakur."
+    },
+    {
+      "triggers": ["experience", "years", "background", "history", "worked"],
+      "answer": "Satyam has 5+ years of professional experience. He's currently a Senior ML Engineer at TechCorp AI Labs, previously a Full-Stack Developer at DataStream Inc., and started as an AI Research Intern at StartupXYZ."
+    },
+    {
+      "triggers": ["project", "portfolio", "built", "made", "work", "showcase"],
+      "answer": "Satyam has built 20+ projects including a Neural Style Transfer App, LLM-Powered Code Review Bot, Real-Time Object Detection Dashboard, Distributed ML Training Orchestrator, and a Semantic Search Engine. Check the Projects section for details!"
+    },
+    {
+      "triggers": ["open source", "github", "contribute", "contribution"],
+      "answer": "Satyam actively contributes to open-source projects. You can explore his work at github.com/satyamthakur."
+    },
+    {
+      "triggers": ["blog", "article", "write", "writing", "post"],
+      "answer": "Satyam writes technical articles about AI/ML and software engineering. Follow him on Twitter or LinkedIn for updates on new posts."
+    },
+    {
+      "triggers": ["hello", "hi", "hey", "greet", "good morning", "good afternoon", "good evening", "howdy"],
+      "answer": "Hey there! 👋 I'm Satyam's AI assistant. I can answer questions about his skills, projects, experience, availability, and how to get in touch. What would you like to know?"
+    },
+    {
+      "triggers": ["who are you", "what are you", "who is this", "are you a bot", "are you ai", "are you human"],
+      "answer": "I'm an AI assistant built into Satyam Thakur's portfolio. I can tell you about his skills, projects, work experience, and how to hire or contact him. Ask me anything!"
+    },
+    {
+      "triggers": ["thank", "thanks", "appreciate", "awesome", "great", "cool", "nice"],
+      "answer": "You're welcome! 😊 Feel free to ask anything else, or reach out to Satyam directly at hello@satyamthakur.in."
+    }
+  ],
+  "suggestions": [
+    "What skills does Satyam have?",
+    "Is Satyam available for hire?",
+    "Tell me about his projects",
+    "What's his experience?",
+    "How can I contact him?",
+    "Does he work with AI/ML?"
+  ]
+}

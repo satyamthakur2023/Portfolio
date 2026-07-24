@@ -1,0 +1,44 @@
+[
+  {
+    "id": "e1",
+    "company": "TechCorp AI Labs",
+    "role": "Senior ML Engineer",
+    "startDate": "2022-06",
+    "endDate": "present",
+    "description": "Leading the ML platform team building scalable training and inference infrastructure.",
+    "highlights": [
+      "Reduced model training time by 40% via distributed data-parallel training on 64 GPUs",
+      "Built an internal AutoML framework adopted by 12 product teams",
+      "Mentored 4 junior engineers and led weekly ML reading group"
+    ],
+    "techStack": ["Python", "PyTorch", "Kubernetes", "MLflow", "AWS SageMaker"]
+  },
+  {
+    "id": "e2",
+    "company": "DataStream Inc.",
+    "role": "Full-Stack Developer",
+    "startDate": "2020-03",
+    "endDate": "2022-05",
+    "description": "Built real-time analytics dashboards and data pipeline tooling for enterprise clients.",
+    "highlights": [
+      "Architected a React + D3 dashboard serving 50k daily active users",
+      "Migrated monolith to microservices, cutting deployment time from 2 hours to 8 minutes",
+      "Implemented end-to-end encryption for all customer data pipelines"
+    ],
+    "techStack": ["React", "Node.js", "PostgreSQL", "Kafka", "Docker"]
+  },
+  {
+    "id": "e3",
+    "company": "StartupXYZ",
+    "role": "AI Research Intern",
+    "startDate": "2019-06",
+    "endDate": "2019-12",
+    "description": "Researched and prototyped NLP models for automated customer support ticket classification.",
+    "highlights": [
+      "Fine-tuned BERT achieving 94% accuracy on support ticket classification",
+      "Published internal technical report on few-shot learning approaches",
+      "Deployed model to production serving 10k requests/day"
+    ],
+    "techStack": ["Python", "HuggingFace", "BERT", "Flask", "Redis"]
+  }
+]

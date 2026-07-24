@@ -1,0 +1,31 @@
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.line {
+  background: linear-gradient(
+    90deg,
+    var(--color-skeleton) 25%,
+    color-mix(in srgb, var(--color-skeleton) 60%, transparent) 50%,
+    var(--color-skeleton) 75%
+  );
+  background-size: 400px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+.title { height: 20px; width: 60%; }
+.body  { height: 14px; width: 100%; }
+.tags  { display: flex; gap: 0.5rem; margin-top: 0.25rem; }
+.tag   { height: 24px; width: 70px; border-radius: 999px; }

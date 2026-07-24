@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p1",
+    "title": "Neural Style Transfer App",
+    "description": "Real-time artistic style transfer using PyTorch and a React frontend with WebSocket streaming.",
+    "techStack": ["React", "Python", "PyTorch", "FastAPI", "WebSocket"],
+    "externalLink": "https://github.com/satyamthakur",
+    "imageUrl": "",
+    "featured": true
+  },
+  {
+    "id": "p2",
+    "title": "LLM-Powered Code Review Bot",
+    "description": "GitHub Action bot that reviews PRs using OpenAI GPT-4 and posts inline comments automatically.",
+    "techStack": ["Node.js", "OpenAI API", "GitHub Actions", "TypeScript"],
+    "externalLink": "https://github.com/satyamthakur",
+    "imageUrl": "",
+    "featured": true
+  },
+  {
+    "id": "p3",
+    "title": "Real-Time Object Detection Dashboard",
+    "description": "Browser-based YOLO v8 inference pipeline with live webcam feed and bounding-box overlays.",
+    "techStack": ["React", "ONNX Runtime Web", "YOLOv8", "Canvas API"],
+    "externalLink": "https://github.com/satyamthakur",
+    "imageUrl": "",
+    "featured": true
+  },
+  {
+    "id": "p4",
+    "title": "Distributed ML Training Orchestrator",
+    "description": "Kubernetes-native job scheduler for distributed PyTorch training with auto-scaling and experiment tracking.",
+    "techStack": ["Python", "Kubernetes", "PyTorch", "MLflow", "Helm"],
+    "externalLink": "https://github.com/satyamthakur",
+    "imageUrl": "",
+    "featured": false
+  },
+  {
+    "id": "p5",
+    "title": "Semantic Search Engine",
+    "description": "Vector-based document search using sentence transformers and Pinecone with a Next.js UI.",
+    "techStack": ["Next.js", "Python", "Sentence Transformers", "Pinecone", "FastAPI"],
+    "externalLink": "https://github.com/satyamthakur",
+    "imageUrl": "",
+    "featured": false
+  }
+]
